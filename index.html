@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minecraft Midgård — mod list</title>
+<style>
+:root { color-scheme: light dark; --ink:#1a1a2e; --muted:#666; --bg:#fafafa; --card:#fff; --line:#e2e2e2; --accent:#3b6ea5; }
+@media (prefers-color-scheme: dark) { :root { --ink:#e8e8ef; --muted:#9a9aa5; --bg:#16161d; --card:#1f1f29; --line:#33333f; --accent:#7aa7d4; } }
+body { font: 16px/1.55 system-ui, sans-serif; color: var(--ink); background: var(--bg); margin: 0; padding: 2rem 1rem; }
+main { max-width: 760px; margin: 0 auto; }
+h1 { margin: 0 0 .25rem; } .sub { color: var(--muted); margin: 0 0 1.5rem; }
+table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+th, td { text-align: left; padding: .55rem .75rem; border-bottom: 1px solid var(--line); }
+th { background: color-mix(in srgb, var(--card) 92%, var(--ink)); font-size: .85rem; text-transform: uppercase; letter-spacing: .04em; }
+tr:last-child td { border-bottom: none; }
+a { color: var(--accent); }
+.side { font-size: .8rem; color: var(--muted); }
+.box { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: .9rem 1rem; margin: 1.25rem 0; }
+code { background: color-mix(in srgb, var(--card) 88%, var(--ink)); padding: .1rem .35rem; border-radius: 4px; font-size: .9em; word-break: break-all; }
+</style></head><body><main>
+<h1>Minecraft Midgård</h1>
+<p class="sub">Minecraft 1.20.1 · Forge 47.4.10 · server <code>(ask the server owner for the address)</code> · 28 mods</p>
+<div class="box"><strong>Automatic install (Prism Launcher — recommended):</strong> mods sync automatically at every game start.
+<ol style="margin:.5rem 0 .25rem; padding-left:1.4rem">
+<li>In Prism, create an instance: Minecraft <strong>1.20.1</strong> with Forge <strong>47.4.10</strong>.</li>
+<li>Download <code>packwiz-installer-bootstrap.jar</code> from the
+<a href="https://github.com/packwiz/packwiz-installer-bootstrap/releases">packwiz-installer-bootstrap releases page</a>
+(it is the only <code>.jar</code> asset under the latest release).</li>
+<li>Save it in the instance's <strong>game folder</strong>: select the instance in Prism and click
+<strong>Folder</strong> — the game folder is the <code>minecraft</code> (or <code>.minecraft</code>) folder inside,
+the one containing <code>mods/</code>. Put the jar there, next to <code>mods/</code>.</li>
+<li>In Prism: <strong>Edit Instance &rarr; Settings &rarr; Custom commands</strong>, tick
+<em>Custom commands</em>, and set <em>Pre-launch command</em> to:<br>
+<code>"$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://cptdad.github.io/minecraft_midgard/pack.toml</code></li>
+<li>Launch the game — a small packwiz window fetches/updates all mods, then Minecraft starts.</li>
+</ol></div>
+<div class="box"><strong>Manual install (CurseForge app):</strong> create/keep a profile for Minecraft 1.20.1 + Forge 47.4.10,
+download each <em>required</em> jar below, then right-click the profile &rarr; <em>Open Folder</em> &rarr; drop them into
+<code>mods/</code>. When this page changes, download whatever is new — required-mod versions must match this list.</div>
+<h2>Required to join</h2>
+<table><thead><tr><th>Mod</th><th>File (version)</th><th>Added</th></tr></thead><tbody>
+<tr><td><a href="https://modrinth.com/mod/oNB5jhlA">[Let&#x27;s Do] Bakery - Farm&amp;Charm Compat</a></td><td><a href="https://cdn.modrinth.com/data/oNB5jhlA/versions/Bz6DYFDT/letsdo-bakery-forge-2.0.6.jar" download>letsdo-bakery-forge-2.0.6.jar</a></td><td class="side">2026-07-07 11:16</td></tr>
+<tr><td><a href="https://modrinth.com/mod/qwbArkQk">[Let&#x27;s Do] Candlelight - Farm&amp;Charm compat</a></td><td><a href="https://cdn.modrinth.com/data/qwbArkQk/versions/MAbMsxdU/letsdo-candlelight-forge-2.0.5.jar" download>letsdo-candlelight-forge-2.0.5.jar</a></td><td class="side">2026-07-07 11:16</td></tr>
+<tr><td><a href="https://modrinth.com/mod/lhGA9TYQ">Architectury API</a></td><td><a href="https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar" download>architectury-9.2.14-forge.jar</a></td><td class="side">2026-07-07 11:16</td></tr>
+<tr><td><a href="https://modrinth.com/mod/HJetCzWo">[Let&#x27;s Do] Farm &amp; Charm</a></td><td><a href="https://cdn.modrinth.com/data/HJetCzWo/versions/9fzY3YV6/letsdo-farm_and_charm-forge-1.0.14.jar" download>letsdo-farm_and_charm-forge-1.0.14.jar</a></td><td class="side">2026-07-07 11:16</td></tr>
+<tr><td><a href="https://modrinth.com/mod/b7NV2plI">[Let&#x27;s Do] Brewery - Farm&amp;Charm Compat</a></td><td><a href="https://cdn.modrinth.com/data/b7NV2plI/versions/CC0M409e/letsdo-brewery-forge-2.0.6.jar" download>letsdo-brewery-forge-2.0.6.jar</a></td><td class="side">2026-07-07 11:16</td></tr>
+<tr><td><a href="https://modrinth.com/mod/fxLOBzMK">Locks Reforged</a></td><td><a href="https://cdn.modrinth.com/data/fxLOBzMK/versions/FnRTXB4K/locks_reforged-1.6.1.jar" download>locks_reforged-1.6.1.jar</a></td><td class="side">2026-07-07 09:25</td></tr>
+<tr><td><a href="https://modrinth.com/mod/LyOBYG8Q">Create: Escalated</a></td><td><a href="https://cdn.modrinth.com/data/LyOBYG8Q/versions/T9TPMmAy/escalated-1.2.1%2Bcreate.6.0.8-mc.1.20.1-forge.jar" download>escalated-1.2.1+create.6.0.8-mc.1.20.1-forge.jar</a></td><td class="side">2026-07-05 19:48</td></tr>
+<tr><td><a href="https://modrinth.com/mod/Mn8ziD0c">Create: High Pressure</a></td><td><a href="https://cdn.modrinth.com/data/Mn8ziD0c/versions/Say8KKfn/create_high_pressure-1.1.0.jar" download>create_high_pressure-1.1.0.jar</a></td><td class="side">2026-07-05 19:48</td></tr>
+<tr><td><a href="https://modrinth.com/mod/UT2M39wf">Create: Copycats+</a></td><td><a href="https://cdn.modrinth.com/data/UT2M39wf/versions/z7s54cjL/copycats-3.0.7%2Bmc.1.20.1-forge.jar" download>copycats-3.0.7+mc.1.20.1-forge.jar</a></td><td class="side">2026-07-05 19:48</td></tr>
+<tr><td><a href="https://modrinth.com/mod/WrpuIfhw">Corpse</a></td><td><a href="https://cdn.modrinth.com/data/WrpuIfhw/versions/7fc0hJN6/corpse-forge-1.20.1-1.0.23.jar" download>corpse-forge-1.20.1-1.0.23.jar</a></td><td class="side">2026-07-05 16:29</td></tr>
+<tr><td><a href="https://modrinth.com/mod/z611fdf7">Create Nuclear</a></td><td><a href="https://cdn.modrinth.com/data/z611fdf7/versions/L3PbtqgG/createnuclear-1.3.1-forge.jar" download>createnuclear-1.3.1-forge.jar</a></td><td class="side">2026-07-05 12:16</td></tr>
+<tr><td><a href="https://modrinth.com/mod/USgVjXsk">Create: The Factory Must Grow</a></td><td><a href="https://cdn.modrinth.com/data/USgVjXsk/versions/ZNOx0jhg/tfmg-1.0.2f.jar" download>tfmg-1.0.2f.jar</a></td><td class="side">2026-07-05 08:58</td></tr>
+<tr><td><a href="https://modrinth.com/mod/GWp4jCJj">Create Big Cannons</a></td><td><a href="https://cdn.modrinth.com/data/GWp4jCJj/versions/ZRgu5o3x/createbigcannons-5.11.4-mc.1.20.1-forge.jar" download>createbigcannons-5.11.4-mc.1.20.1-forge.jar</a></td><td class="side">2026-07-05 08:58</td></tr>
+<tr><td><a href="https://modrinth.com/mod/1bokaNcj">Xaero&#x27;s Minimap</a></td><td><a href="https://cdn.modrinth.com/data/1bokaNcj/versions/LHQz9XA1/xaerominimap-forge-1.20.1-26.1.0.jar" download>xaerominimap-forge-1.20.1-26.1.0.jar</a></td><td class="side">2026-07-05 08:56</td></tr>
+<tr><td><a href="https://modrinth.com/mod/u6dRKJwZ">Just Enough Items (JEI)</a></td><td><a href="https://cdn.modrinth.com/data/u6dRKJwZ/versions/vnxhddW4/jei-1.20.1-forge-15.20.0.133.jar" download>jei-1.20.1-forge-15.20.0.133.jar</a></td><td class="side">2026-07-05 08:56</td></tr>
+<tr><td><a href="https://modrinth.com/mod/An633Gxh">Block Pack</a></td><td><a href="https://cdn.modrinth.com/data/An633Gxh/versions/7hOjMh5G/bf_blockpack-forge-1.20.1-1.0.10.jar" download>bf_blockpack-forge-1.20.1-1.0.10.jar</a></td><td class="side">2026-07-05 08:56</td></tr>
+<tr><td><a href="https://modrinth.com/mod/uXXizFIs">FerriteCore</a></td><td><a href="https://cdn.modrinth.com/data/uXXizFIs/versions/DG5Fn9Sz/ferritecore-6.0.1-forge.jar" download>ferritecore-6.0.1-forge.jar</a></td><td class="side">2026-07-05 08:56</td></tr>
+<tr><td><a href="https://modrinth.com/mod/nmDcB62a">ModernFix</a></td><td><a href="https://cdn.modrinth.com/data/nmDcB62a/versions/JUhfu5Dq/modernfix-forge-5.27.58%2Bmc1.20.1.jar" download>modernfix-forge-5.27.58+mc1.20.1.jar</a></td><td class="side">2026-07-05 08:56</td></tr>
+<tr><td><a href="https://modrinth.com/mod/ResbpANg">Create Ore Excavation</a></td><td><a href="https://cdn.modrinth.com/data/ResbpANg/versions/9mCy0ePP/createoreexcavation-1.20-1.6.5.jar" download>createoreexcavation-1.20-1.6.5.jar</a></td><td class="side">2026-07-05 08:56</td></tr>
+<tr><td><a href="https://modrinth.com/mod/N9QToVpw">Create: Ultimate Factory</a></td><td><a href="https://cdn.modrinth.com/data/N9QToVpw/versions/PYJJQvb8/create_ultimate_factory-2.2.4-forge-1.20.1.jar" download>create_ultimate_factory-2.2.4-forge-1.20.1.jar</a></td><td class="side">2026-07-05 08:56</td></tr>
+<tr><td><a href="https://modrinth.com/mod/FTeXqI9v">Create: New Age</a></td><td><a href="https://cdn.modrinth.com/data/FTeXqI9v/versions/7vnwbouk/create-new-age-1.2.0%2Bforge-mc1.20.1.jar" download>create-new-age-1.2.0+forge-mc1.20.1.jar</a></td><td class="side">2026-07-05 08:56</td></tr>
+<tr><td><a href="https://modrinth.com/mod/B3pb093D">Ritchie&#x27;s Projectile Library</a></td><td><a href="https://cdn.modrinth.com/data/B3pb093D/versions/PdGBsNte/ritchiesprojectilelib-2.1.1%2Bmc.1.20.1-forge.jar" download>ritchiesprojectilelib-2.1.1+mc.1.20.1-forge.jar</a></td><td class="side">2026-07-05 08:56</td></tr>
+<tr><td><a href="https://modrinth.com/mod/LNytGWDc">Create</a></td><td><a href="https://cdn.modrinth.com/data/LNytGWDc/versions/8amzvn9x/create-1.20.1-6.0.8.jar" download>create-1.20.1-6.0.8.jar</a></td><td class="side">2026-07-05 08:56</td></tr>
+</tbody></table>
+<h2>Optional — recommended client mods</h2>
+<p class="sub">Performance and quality-of-life mods. The server runs fine without them on your side; versions need not match.</p>
+<table><thead><tr><th>Mod</th><th>File (version)</th><th>Added</th></tr></thead><tbody>
+<tr><td><a href="https://modrinth.com/mod/X01iuqRJ">Visual Health</a></td><td><a href="https://cdn.modrinth.com/data/X01iuqRJ/versions/uHJCRuPT/visualhealth-forge-1.20.1-2.0.3.jar" download>visualhealth-forge-1.20.1-2.0.3.jar</a></td><td class="side">2026-07-05 08:57</td></tr>
+<tr><td><a href="https://modrinth.com/mod/GchcoXML">Oculus</a></td><td><a href="https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar" download>oculus-mc1.20.1-1.8.0.jar</a></td><td class="side">2026-07-05 08:56</td></tr>
+<tr><td><a href="https://modrinth.com/mod/zxrHoh3i">Faster Block Placement</a></td><td><a href="https://cdn.modrinth.com/data/zxrHoh3i/versions/4qVFEvPs/fasterblockplacement-1.0.1.jar" download>fasterblockplacement-1.0.1.jar</a></td><td class="side">2026-07-05 08:56</td></tr>
+<tr><td><a href="https://modrinth.com/mod/NNAgCjsB">Entity Culling</a></td><td><a href="https://cdn.modrinth.com/data/NNAgCjsB/versions/MloBcsQQ/entityculling-forge-1.10.5-mc1.20.1.jar" download>entityculling-forge-1.10.5-mc1.20.1.jar</a></td><td class="side">2026-07-05 08:56</td></tr>
+<tr><td><a href="https://modrinth.com/mod/sk9rgfiA">Embeddium</a></td><td><a href="https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar" download>embeddium-0.3.31+mc1.20.1.jar</a></td><td class="side">2026-07-05 08:56</td></tr>
+</tbody></table>
+<p class="sub" style="margin-top:1rem">Generated live from the packwiz manifest — always current.</p>
+</main></body></html>

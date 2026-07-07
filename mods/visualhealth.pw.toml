@@ -1,0 +1,13 @@
+name = "Visual Health"
+filename = "visualhealth-forge-1.20.1-2.0.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/X01iuqRJ/versions/uHJCRuPT/visualhealth-forge-1.20.1-2.0.3.jar"
+hash-format = "sha512"
+hash = "2461df082726e65f094a76b8d7a5456a9903f4de39a2f40156d6e7c45f2ef77d6fa74ec127c9bf8d913a64a3b78bb8222f0d1efb6c440983cc99bda963d833b0"
+
+[update]
+[update.modrinth]
+mod-id = "X01iuqRJ"
+version = "uHJCRuPT"

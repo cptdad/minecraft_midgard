@@ -1,0 +1,13 @@
+name = "Block Pack"
+filename = "bf_blockpack-forge-1.20.1-1.0.10.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/An633Gxh/versions/7hOjMh5G/bf_blockpack-forge-1.20.1-1.0.10.jar"
+hash-format = "sha512"
+hash = "53bd5f28577475e2c14dcd783ef191b6240c29f7cc7506ba206da42cfb39be83502728ce17d6a13a1bf0f84312be30b816f9d3f40efbbe5a228c2b7799316ef4"
+
+[update]
+[update.modrinth]
+mod-id = "An633Gxh"
+version = "7hOjMh5G"

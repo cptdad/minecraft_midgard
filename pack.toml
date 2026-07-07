@@ -1,0 +1,13 @@
+name = "Minecraft Midgård"
+author = "user"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "c760d1b1734ff0f54ad1b64b4d100988e2db720f265c6a26363f422a255a4f66"
+
+[versions]
+forge = "47.4.10"
+minecraft = "1.20.1"

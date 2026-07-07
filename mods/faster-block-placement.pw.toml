@@ -1,0 +1,13 @@
+name = "Faster Block Placement"
+filename = "fasterblockplacement-1.0.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/zxrHoh3i/versions/4qVFEvPs/fasterblockplacement-1.0.1.jar"
+hash-format = "sha512"
+hash = "6ea4855548e327305106ebc0a41df418015376fda599a781c933083d57841e91523481ec2b5c02c0f241a7082a1053c65076d7076ab8ecaea4c702470849892c"
+
+[update]
+[update.modrinth]
+mod-id = "zxrHoh3i"
+version = "4qVFEvPs"
