@@ -16,6 +16,11 @@ hash = "ba71bdea2bb0e65eb53646a70e710a23bd711743aba3bc8ba1f2e1034f1cbc50"
 metafile = true
 
 [[files]]
+file = "mods/bubustein-money.pw.toml"
+hash = "05f2754639e0f1b04c7a6f365b768ee0697a4905bcf9e6d3214e0648537259c3"
+metafile = true
+
+[[files]]
 file = "mods/copycats.pw.toml"
 hash = "d89b1d59b9865cad867c71bbd2bc749b66fe49c307a23e77020b73b3d65b65f1"
 metafile = true

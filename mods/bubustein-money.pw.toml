@@ -1,0 +1,13 @@
+name = "BUBUSTEIN's Money Mod"
+filename = "bubusteinmoneymod-Forge-mc1.20.1-5.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/QzlWq3M9/versions/30N9TpkJ/bubusteinmoneymod-Forge-mc1.20.1-5.1.0.jar"
+hash-format = "sha512"
+hash = "8ff611af600153dbc9361b4b16392a4ce8e8b5abe16c24b2f34fa9512c591d7d9c848a86b2fc05e1ededb1743423886b6c3825c9ade83ee748bcbe3a608c1b74"
+
+[update]
+[update.modrinth]
+mod-id = "QzlWq3M9"
+version = "30N9TpkJ"
